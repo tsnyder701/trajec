@@ -1,0 +1,23 @@
+/target
+/classes
+/checkouts
+profiles.clj
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+/.lein-*
+/.nrepl-port
+/.prepl-port
+.hgignore
+.hg/
+# output directories and saved setup configs
+result*/
+/results/
+trajec.edn
+# editor / tooling
+.clj-kondo/
+.lsp/
+# macOS and runtime noise
+.DS_Store
+nohup.out
